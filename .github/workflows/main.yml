@@ -12,6 +12,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Extract iOS project
+        run: unzip -o SIT-IG-Workspace-iOS-GitHub.zip
+
       - name: Install XcodeGen
         run: brew install xcodegen
 
